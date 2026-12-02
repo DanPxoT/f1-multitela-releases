@@ -1,15 +1,17 @@
-# F1 Multitela
+# Pit Multitela
 
 **[Português](#português) · [English](#english)**
 
 > Programa independente, feito por fã. Não é afiliado à Formula 1, à FIA nem à F1 TV.
 > Independent fan-made program. Not affiliated with Formula 1, the FIA or F1 TV.
 
+**Gratuito. Se ele te ajuda, [apoie no Ko-fi](https://ko-fi.com/danpxot) ☕ · Free. If it helps you, [support it on Ko-fi](https://ko-fi.com/danpxot) ☕**
+
 ---
 
 ## Português
 
-O F1 Multitela é um programa para Windows que transforma a sua assinatura da **F1 TV Pro** numa central de transmissão: cada câmera numa janela própria, todas sincronizadas, com os dados da corrida desenhados sobre a imagem.
+O Pit Multitela é um programa para Windows que transforma a sua assinatura da **F1 TV Pro** numa central de transmissão: cada câmera numa janela própria, todas sincronizadas, com os dados da corrida desenhados sobre a imagem.
 
 ### O que ele faz
 
@@ -43,7 +45,6 @@ O F1 Multitela é um programa para Windows que transforma a sua assinatura da **
 - Visual próprio, com painéis que se recolhem com um clique.
 - Interface em português ou inglês.
 - Horários das sessões no fuso do seu computador.
-- Atalhos para Stream Deck.
 - Atualiza sozinho quando sai versão nova.
 
 ### O que você precisa
@@ -52,17 +53,20 @@ O F1 Multitela é um programa para Windows que transforma a sua assinatura da **
 - Internet. As legendas dos rádios funcionam melhor com placa de vídeo NVIDIA.
 
 ### Como instalar
-1. Em **[Releases](https://github.com/DanPxoT/f1-multitela-releases/releases/latest)**, baixe o arquivo `F1-Multitela-Setup-….exe`.
+1. Em **[Releases](https://github.com/DanPxoT/f1-multitela-releases/releases/latest)**, baixe o arquivo `Pit-Multitela-Setup-….exe`.
 2. Abra o arquivo. Se o Windows avisar "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**. O programa ainda não tem assinatura digital paga.
 3. Na primeira vez, entre com a **sua** conta da F1 TV. O login fica só no seu computador.
 
 As próximas versões chegam sozinhas: o programa avisa com uma barra de progresso e instala quando você reiniciar.
 
+### Apoie o projeto
+O Pit Multitela é gratuito e feito nas horas vagas. Se ele melhora as suas corridas, você pode apoiar com qualquer valor no **[Ko-fi](https://ko-fi.com/danpxot)** (cartão ou PayPal, de qualquer país). No Brasil, dá para mandar um **Pix pelo [LivePix](https://livepix.gg/danpxot)**. Também dá pelo botão **Pague meu cafezinho!** no topo do programa, que mostra o QR code do Pix.
+
 ---
 
 ## English
 
-F1 Multitela is a Windows program that turns your **F1 TV Pro** subscription into a viewing station: every camera in its own window, all in sync, with live race data drawn on top of the picture.
+Pit Multitela is a Windows program that turns your **F1 TV Pro** subscription into a viewing station: every camera in its own window, all in sync, with live race data drawn on top of the picture.
 
 ### What it does
 
@@ -96,7 +100,6 @@ F1 Multitela is a Windows program that turns your **F1 TV Pro** subscription int
 - Its own look, with panels that collapse with one click.
 - Portuguese or English interface.
 - Session times in your computer's time zone.
-- Stream Deck shortcuts.
 - Updates itself when a new version is out.
 
 ### What you need
@@ -105,8 +108,11 @@ F1 Multitela is a Windows program that turns your **F1 TV Pro** subscription int
 - An internet connection. Radio subtitles work best with an NVIDIA graphics card.
 
 ### How to install
-1. In **[Releases](https://github.com/DanPxoT/f1-multitela-releases/releases/latest)**, download `F1-Multitela-Setup-….exe`.
+1. In **[Releases](https://github.com/DanPxoT/f1-multitela-releases/releases/latest)**, download `Pit-Multitela-Setup-….exe`.
 2. Run it. If Windows says "Windows protected your PC", click **More info → Run anyway**. The program does not have a paid code-signing certificate yet.
 3. The first time, sign in with **your own** F1 TV account. Your login stays on your computer only.
 
 New versions arrive on their own: the program shows a progress bar and installs the update when you restart it.
+
+### Support the project
+Pit Multitela is free and built in spare time. If it makes your race weekends better, you can chip in any amount on **[Ko-fi](https://ko-fi.com/danpxot)** (card or PayPal, from any country). There is also a **Buy me a coffee!** button at the top of the program.
